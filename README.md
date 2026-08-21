@@ -53,6 +53,6 @@ My engineering priorities are privacy by default, graceful degradation, measurab
 
 ## Connect
 
-- Portfolio and product work: [comparatechprecos.com.br](https://comparatechprecos.com.br/)
+- Portfolio and product work: [boizap.com.br](https://www.boizap.com.br/)
 - Professional profile: [LinkedIn](https://www.linkedin.com/in/leonardo-souza-44118183)
 - Open-source work: [Oráculo Decision OS](https://github.com/LeoBarreto38/oraculo-decision-os)
