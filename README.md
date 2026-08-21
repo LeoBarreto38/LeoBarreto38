@@ -17,6 +17,10 @@
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
   <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white">
   <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white">
+  <img alt="n8n" src="https://shields.io">
+  <img alt="Supabase" src="https://shields.io">
+  <img alt="PWA" src="https://shields.io">
+  
 </p>
 
 ## What I build
