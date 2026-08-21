@@ -20,7 +20,7 @@
   <img alt="n8n" src="https://shields.io">
   <img alt="Supabase" src="https://shields.io">
   <img alt="PWA" src="https://shields.io">
-  
+
 </p>
 
 ## What I build
