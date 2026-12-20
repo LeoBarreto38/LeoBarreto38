@@ -1,6 +1,6 @@
 # Leonardo Alves Souza
 
-**AI automation · integrations · local-first systems · resilient product engineering**
+**AI Automation Analyst | n8n, WhatsApp Business API, REST APIs and LLM agents | Production SaaS with 126 active producers**
 
 Princesa Isabel, PB, Brazil · Remote
 
@@ -18,7 +18,7 @@ Personal projects since 2022, starting in VS Code with AI as an aid. Today I use
 
 | Project | What it demonstrates |
 | --- | --- |
-| **[BoiZap](https://www.boizap.com.br)** · Production SaaS | Cattle-management SaaS over WhatsApp + a full PWA. Active pilot with 126 producers, 3,200 messages/month, 3s average response, R$ 260/month infrastructure. Self-hosted n8n in Docker, Supabase/PostgreSQL, Meta WhatsApp Cloud API, Cloudflare Workers/Pages/Tunnel, Gemini and Groq Whisper. |
+| **[BoiZap](https://www.boizap.com.br)** · Production SaaS | Cattle-management SaaS over WhatsApp + a full PWA. Implementation, onboarding and training for 126 active producers in the pilot; self-service over WhatsApp/PWA with 3,200 messages/month, 3s average response and 186 incidents handled through logs, SQL and Postman. R$ 260/month infrastructure. Self-hosted n8n in Docker, Supabase/PostgreSQL, Meta WhatsApp Cloud API, Cloudflare Workers/Pages/Tunnel, Gemini and Groq Whisper. |
 | **[Oráculo Decision OS](https://github.com/LeoBarreto38/oraculo-decision-os)** · Open source | Local-first decision operating system with FastAPI, React, TypeScript and SQLite. Structures evidence, alternatives, red-team analysis, predictions, outcomes and calibration. |
 | **Sentinel Ecosystem** · Private | Local monitoring ecosystem: IP/RTSP camera ingestion, Python server, Android companion app, automated tests, CI, telemetry and failure recovery. |
 | **LeoFlix** · Private | Local media platform in daily use: catalog, playback continuity, subtitles/translation, secure remote access and Chromecast. FastAPI, Supabase, automated tests. |
