@@ -1,24 +1,12 @@
-<h1 align="center">Leonardo Alves Souza</h1>
+# Leonardo Alves Souza
 
-<p align="center">
-  <strong>AI automation · integrations · local-first systems · resilient product engineering</strong><br>
-  Princesa Isabel, PB, Brazil · Remote
-</p>
+**AI automation · integrations · local-first systems · resilient product engineering**
 
-<p align="center">
-  <a href="https://www.boizap.com.br/">BoiZap</a> ·
-  <a href="https://www.linkedin.com/in/leonardo-alves-souza-44118183">LinkedIn</a> ·
-  <a href="https://github.com/LeoBarreto38/oraculo-decision-os">Featured open-source project</a>
-</p>
+Princesa Isabel, PB, Brazil · Remote
 
-<p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
-  <img alt="n8n" src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
-  <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white">
-</p>
+[BoiZap](https://www.boizap.com.br) · [LinkedIn](https://www.linkedin.com/in/leonardo-alves-souza-44118183) · [Featured open-source project](https://github.com/LeoBarreto38/oraculo-decision-os)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 
 ## What I build
 
@@ -30,11 +18,11 @@ Personal projects since 2022, starting in VS Code with AI as an aid. Today I use
 
 | Project | What it demonstrates |
 | --- | --- |
-| **[BoiZap](https://www.boizap.com.br/)** · Production SaaS | Cattle-management SaaS over WhatsApp + a full PWA. Active pilot with 126 producers, 3,200 messages/month, 3s average response, R$ 260/month infrastructure. Self-hosted n8n in Docker, Supabase/PostgreSQL, Meta WhatsApp Cloud API, Cloudflare Workers/Pages/Tunnel, Gemini and Groq Whisper. |
+| **[BoiZap](https://www.boizap.com.br)** · Production SaaS | Cattle-management SaaS over WhatsApp + a full PWA. Active pilot with 126 producers, 3,200 messages/month, 3s average response, R$ 260/month infrastructure. Self-hosted n8n in Docker, Supabase/PostgreSQL, Meta WhatsApp Cloud API, Cloudflare Workers/Pages/Tunnel, Gemini and Groq Whisper. |
 | **[Oráculo Decision OS](https://github.com/LeoBarreto38/oraculo-decision-os)** · Open source | Local-first decision operating system with FastAPI, React, TypeScript and SQLite. Structures evidence, alternatives, red-team analysis, predictions, outcomes and calibration. |
 | **Sentinel Ecosystem** · Private | Local monitoring ecosystem: IP/RTSP camera ingestion, Python server, Android companion app, automated tests, CI, telemetry and failure recovery. |
 | **LeoFlix** · Private | Local media platform in daily use: catalog, playback continuity, subtitles/translation, secure remote access and Chromecast. FastAPI, Supabase, automated tests. |
-| **[ComparaTech](https://comparatechprecos.com.br/)** · Private codebase | Product-price comparison experience for electronics and home appliances. |
+| **Production control panel (Oracle VPS)** · Private | Custom control and observability panel to monitor the production projects hosted on my Oracle VPS (BoiZap and bots): service diagnostics, health signals and failure-recovery tracking. Access-protected; shown as a technical case in interviews. |
 
 > Private projects are shown at a high level to preserve implementation details and user data while documenting the engineering scope. Technical cases are available in interviews under my control.
 
@@ -54,6 +42,6 @@ Personal projects since 2022, starting in VS Code with AI as an aid. Today I use
 
 ## Connect
 
-- Product in production: [boizap.com.br](https://www.boizap.com.br/)
+- Product in production: [boizap.com.br](https://www.boizap.com.br)
 - Professional profile: [LinkedIn](https://www.linkedin.com/in/leonardo-alves-souza-44118183)
 - Open-source work: [Oráculo Decision OS](https://github.com/LeoBarreto38/oraculo-decision-os)
