@@ -1,42 +1,42 @@
-<h1 align="center">Leonardo Barreto</h1>
+<h1 align="center">Leonardo Alves Souza</h1>
 
 <p align="center">
-  <strong>Local-first systems · AI-assisted decision infrastructure · automation · resilient product engineering</strong>
+  <strong>AI automation · integrations · local-first systems · resilient product engineering</strong><br>
+  Princesa Isabel, PB, Brazil · Remote
 </p>
 
 <p align="center">
-  <a href="https://comparatechprecos.com.br/">Website</a> ·
-  <a href="https://www.linkedin.com/in/leonardo-souza-44118183">LinkedIn</a> ·
+  <a href="https://www.boizap.com.br/">BoiZap</a> ·
+  <a href="https://www.linkedin.com/in/leonardo-alves-souza-44118183">LinkedIn</a> ·
   <a href="https://github.com/LeoBarreto38/oraculo-decision-os">Featured open-source project</a>
 </p>
 
 <p align="center">
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="n8n" src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
   <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white">
-  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white">
-
 </p>
 
 ## What I build
 
-I build practical software that keeps critical workflows observable, recoverable and under user control. My work spans AI-assisted decision systems, computer vision, Android applications, local media platforms and deterministic workflow automation.
+Computer Science graduate (UPE) building and operating production software end to end: process mapping, AI workflows, REST APIs and webhooks, databases, Docker deployment, documentation and incident investigation with logs and SQL.
 
-My engineering priorities are privacy by default, graceful degradation, measurable outcomes and human approval at high-impact boundaries.
+Personal projects since 2022, starting in VS Code with AI as an aid. Today I use AI intensively, with tests, review and production operation — evidence over assumptions, human approval at high-impact boundaries, and graceful degradation by design.
 
 ## Featured systems
 
 | Project | What it demonstrates |
 | --- | --- |
-| **[Oráculo Decision OS](https://github.com/LeoBarreto38/oraculo-decision-os)** · Open source | A local-first decision operating system built with FastAPI, React, TypeScript and SQLite. Structures evidence, alternatives, red-team analysis, predictions, outcomes and calibration. |
-| **Sentinela Ecosystem** · Private | A multi-camera security platform combining IP-camera ingestion, MediaMTX/FFmpeg processing, computer-vision analysis, operational telemetry and an Android companion experience. |
-| **LeoFlix** · Private | A local-first media platform focused on resilient catalog navigation, playback continuity, remote access and persistent Chromecast controls. |
-| **Freelance OS** · Private | A deterministic opportunity pipeline with deduplication, proposal workflow, ROI safety gates and explicit handling of unknown financial inputs. |
-| **[ComparaTech](https://comparatechprecos.com.br/)** · Private codebase | A product-price comparison experience for electronics and home appliances. |
+| **[BoiZap](https://www.boizap.com.br/)** · Production SaaS | Cattle-management SaaS over WhatsApp + a full PWA. Active pilot with 126 producers, 3,200 messages/month, 3s average response, R$ 260/month infrastructure. Self-hosted n8n in Docker, Supabase/PostgreSQL, Meta WhatsApp Cloud API, Cloudflare Workers/Pages/Tunnel, Gemini and Groq Whisper. |
+| **[Oráculo Decision OS](https://github.com/LeoBarreto38/oraculo-decision-os)** · Open source | Local-first decision operating system with FastAPI, React, TypeScript and SQLite. Structures evidence, alternatives, red-team analysis, predictions, outcomes and calibration. |
+| **Sentinel Ecosystem** · Private | Local monitoring ecosystem: IP/RTSP camera ingestion, Python server, Android companion app, automated tests, CI, telemetry and failure recovery. |
+| **LeoFlix** · Private | Local media platform in daily use: catalog, playback continuity, subtitles/translation, secure remote access and Chromecast. FastAPI, Supabase, automated tests. |
+| **[ComparaTech](https://comparatechprecos.com.br/)** · Private codebase | Product-price comparison experience for electronics and home appliances. |
 
-> Private projects are shown at a high level to preserve implementation details and user data while documenting the engineering scope.
+> Private projects are shown at a high level to preserve implementation details and user data while documenting the engineering scope. Technical cases are available in interviews under my control.
 
 ## Engineering principles
 
@@ -48,12 +48,12 @@ My engineering priorities are privacy by default, graceful degradation, measurab
 
 ## Current focus
 
+- AI automation and integrations that survive real users, real incidents and real budgets.
 - Growing **Oráculo** as a polished open-source decision-intelligence platform.
-- Building reliable AI-assisted systems without surrendering user control.
-- Turning complex local workflows into clear, maintainable products.
+- Reliable local-first systems without surrendering user control.
 
 ## Connect
 
-- Portfolio and product work: [boizap.com.br](https://www.boizap.com.br/)
-- Professional profile: [LinkedIn](https://www.linkedin.com/in/leonardo-souza-44118183)
+- Product in production: [boizap.com.br](https://www.boizap.com.br/)
+- Professional profile: [LinkedIn](https://www.linkedin.com/in/leonardo-alves-souza-44118183)
 - Open-source work: [Oráculo Decision OS](https://github.com/LeoBarreto38/oraculo-decision-os)
